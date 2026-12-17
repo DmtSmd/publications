@@ -61,13 +61,15 @@
         Содержимое элемента
       </label>
 
-      <input id="publication_content" class="field-control" name="publication_content"
-        value="{{ publication.publication_content }}">
-
-      <label class="checkbox-row">
-        <input type="checkbox" name="publication_is_numeric">
-        <span>Числовое значение</span>
-      </label>
+      <input
+      id="publication_content"
+      class="field-control"
+      name="publication_content"
+    >
+        <label class="checkbox-row">
+          <input type="checkbox" name="publication_is_numeric">
+          <span>Текстовое / числовое</span>
+        </label>
 
       <label class="field-label" for="publication_layer">
         Порядок наложения
@@ -86,10 +88,10 @@
       </p>
 
       <label class="checkbox-row">
-        <input type="checkbox" name="publication_filtering" checked>
+        <input type="checkbox" name="publication_filtering">
         <span>Фильтрация</span>
       </label>
-
+      
     </main>
 
     <nav class="bottom-nav">
